@@ -583,9 +583,10 @@ int main(void) {
 ![phase_1 双路径复盘与 ret 前栈顶确认](imgs/lab11_phase1.png)
 
 根据本人两轮观察填写下表并回答 3 个简短问题：
-调试轮次	x/s $rdi 读到的内容	strings_not_equal 返回的 eax	test eax, eax 后的 ZF	执行 je 后的 $rip
-第一轮（本人学号）	"2024204005"	1	ZF = 0（eflags 0x202，无 ZF）	0x400ef2 <phase_1+18>: call explode_bomb
-第二轮（answers.txt）	"Border relations with Canada have never been better."	0	ZF = 1（eflags 0x246，含 ZF）	0x400ef7 <phase_1+23>: add rsp,0x8
+| 调试轮次 | `x/s $rdi` 读到的内容 | `strings_not_equal` 返回的 `eax` | `test eax, eax` 后的 `ZF` | 执行 `je` 后的 `$rip` |
+| :--- | :--- | :--- | :--- | :--- |
+| 第一轮（本人学号） | `"2024204005"` | `1` | `ZF = 0`（`eflags 0x202`，无 `ZF`） | `0x400ef2 <phase_1+18>: call explode_bomb` |
+| 第二轮（`answers.txt`） | `"Border relations with Canada have never been better."` | `0` | `ZF = 1`（`eflags 0x246`，含 `ZF`） | `0x400ef7 <phase_1+23>: add rsp,0x8` |
 
 1. 为什么 `strings_not_equal` 返回 `0` 时，`je` 反而会跳过去避开 `explode_bomb`？结合 `test eax, eax` 与 `ZF` 说明。
 
@@ -597,7 +598,7 @@ int main(void) {
 
 3. 在任务 2 中，为什么 `fgets(line, sizeof(line), fp)` 必须传入缓冲区大小 `sizeof(line)`，并且读取后常常需要去掉末尾的 `'\n'`？
 
-   > 本人解释：`fgets` 必须知道缓冲区有多大，才能最多读入 `sizeof(line) - 1` 个字符并留出 1 字节存放结尾 `'\0'`，从而避免一行过长时写越界（这正是 `%s` 不加宽度限制的危险）。另外，`fgets` 会把文件行尾的换行符 `'\n'` 一并读进数组，例如 `ID-2026010010\n\0`；而程序里写好的预期字符串是 `"ID-2026010010"`，直接 `strcmp` 会因为多出的 `'\n'` 判定不相等。所以先用 `strlen` 求长度，若最后一个字符是 `'\n'` 就改成 `'\0'`，再做比较才能得到正确的 `PASS`。
+   > 本人解释：`fgets` 必须知道缓冲区有多大，才能最多读入 `sizeof(line) - 1` 个字符并留出 1 字节存放结尾 `'\0'`，从而避免一行过长时写越界（这正是 `%s` 不加宽度限制的危险）。另外，`fgets` 会把文件行尾的换行符 `'\n'` 一并读进数组，例如 `ID-2024204005\n\0`；而程序里写好的预期字符串是 `"ID-2024204005"`，直接 `strcmp` 会因为多出的 `'\n'` 判定不相等。所以先用 `strlen` 求长度，若最后一个字符是 `'\n'` 就改成 `'\0'`，再做比较才能得到正确的 `PASS`。
 
 ## 四、文件提交与截止时间
 
