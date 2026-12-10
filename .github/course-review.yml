@@ -571,3 +571,46 @@ assignments:
         lab11_phase1.png 应能辨认第二轮（正确输入 / answers.txt）在 GDB 调试 phase_1 时的终端输出，包含 eax 为 0、eflags 含 ZF、je 跳到 0x400ef7 以及 ret 前 x/gx $rsp 读出 0x400e3f（或 0x0000000000400e3f）。接受 GDB 命令简写与等价查看方式。
       - >-
         三张截图均来自本人 Kali 终端与 GDB 实际操作，关键命令和输出清晰可辨认即可，允许不同主题、布局、缩放和界面语言；不使用手机拍屏反光模糊或网上截图冒充。
+  Lab12:
+    enabled: true
+    deadline: "2026-12-19T00:00:00+08:00"
+    grading:
+      mode: tiered
+      max_points: "10.00"
+    min_nonempty_lines: 0
+    allow_extra_files: false
+    report_template: homework/Lab12/Lab12.md
+    required_files:
+      - Lab12.md
+      - imgs/lab12_input.png
+      - imgs/lab12_normal_stack.png
+      - imgs/lab12_return.png
+    template_metrics:
+      enabled: true
+      report_file: Lab12.md
+      characters: ['#', '-', '*', '`', '|', '>']
+      max_file_bytes: 200000
+    vision_files:
+      - imgs/lab12_input.png
+      - imgs/lab12_normal_stack.png
+      - imgs/lab12_return.png
+    review_points:
+      - >-
+        本次只提交 Lab12.md 和三张指定 PNG 共 4 个文件；姓名和 10 位学号须与登记身份一致，保留模板标题、说明、表格和图片引用（含模板自带的 ../../homework/Lab12/imgs/process_memory_and_stack.png、../../homework/Lab12/imgs/getbuf_stack.png 与 ../../homework/Lab12/imgs/getbuf_six_stops.png 三张示意图引用），仅替换填写提示。不提交 CLion 项目、手册自带示意图、ctarget、hex2raw、cookie.txt、sample.txt 或 sample.raw。
+      - >-
+        3.4 节 6 个停点观察记录表全部 6 行须填写完整：rsp 依次体现基准值、call 后减 8、sub 后再减 40（0x28）、输入 Hi 后不变、add 后加 40、ret 后再加 8 恢复基准值；本步核对的关键读数依次对应停点 1 的 rip（0x401971）、停点 2～5 的返回地址（0x401976，且停点 4 的 x/3bx $rsp 为 0x48 0x69 0x00）、停点 6 的 rip（0x401976）（接受等价十六进制写法与本人实际 rsp 地址）。
+      - >-
+        第四节基本信息表 6 项均须填写完整：&source[31] 起两个字节（41 00）、&buf[0] 起八个字节（41 41 41 41 41 41 41 00）、cookie.txt 的值（0x59b997fa 或本人课程包对应值）、sample.txt 与 sample.raw 的字节数（18 字节与 7 字节）、getbuf 缓冲区大小（0x28 / 40 字节）和 getbuf 原本返回地址（0x401976）。接受等价格式与空格写法。
+      - >-
+        第四节 3 道简答题均须填写本人解释，不能留空或保留占位提示：第 1 题指出 source 结束符在下标 32、buf 结束符在下标 7，结合 "%7s" 与结束符 00 说明为何只打印 7 个 A；第 2 题说明 sample.txt 中数字字符、空格和换行各占文本字节，hex2raw 将两位十六进制转为单个原始字节（48 69 00 对应 "Hi" 加结束符，文件末尾另带 0a 故为 7 字节）；第 3 题指出 sub rsp, 0x28 后返回地址位于 rsp+0x28（40 字节处），并结合停点 5 的栈顶读数 0x401976 与停点 6 执行 ret 后 rip 回到 0x401976（test+14）确认正常返回。接受简短、口语化或等价表述；文本审核不因看不到截图判缺少视觉证据。
+      - >-
+        迟交由系统按 tiered 分段规则自动限制成绩上限，不阻止合并；文本审核只检查作业内容本身是否完整准确，严禁以超过截止时间、推送时间晚于截止时间为由判定 FAIL，也不要将报告模板中的截止时间说明当成内容驳回依据。
+    vision_review_points:
+      - >-
+        lab12_input.png 应来自本人 CLion 调试画面，能辨认暂停在 printf("buf = %s\n", buf); 所在源码行，以及 Memory View 中 buf 的起始地址和连续 8 个字节（41 41 41 41 41 41 41 00）。
+      - >-
+        lab12_normal_stack.png 应来自本人 Kali GDB 操作，能辨认输入 Hi 后停在 Gets 返回处（停点 4，0x4017b4），并显示 x/s $rsp（"Hi"）、x/3bx $rsp（0x48 0x69 0x00）和 x/gx $rsp+0x28（0x401976 或 0x0000000000401976）。
+      - >-
+        lab12_return.png 应来自本人 Kali GDB 操作，能在同一张图中辨认停点 5 执行 ret 前 x/gx $rsp 读出的 0x401976、停点 6 执行 ret 后 rip 回到 0x401976（test+14），以及 continue 后的正常返回提示（含 Getbuf returned 0x1 与 Normal return）。
+      - >-
+        三张截图均来自本人实际操作，关键文字清晰可辨认即可，允许不同主题、布局、缩放和界面语言；不使用手机拍屏反光模糊或网上截图冒充。
