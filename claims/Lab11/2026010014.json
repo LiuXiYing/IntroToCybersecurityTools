@@ -1,0 +1,33 @@
+{
+  "assignment_id": "Lab11",
+  "course_id": "intro-to-cybersecurity-tools",
+  "created_at": "2026-12-11T09:50:27.449697+00:00",
+  "eligibility": "ELIGIBLE",
+  "eligibility_rule_version": "v1",
+  "event_at": "2026-12-11T09:49:16+00:00",
+  "files": [
+    {
+      "blob_sha": "0a4594a4138d4d20fcb2fc4bfd606b5e3fd4228e",
+      "path": "2026010014李丰韧/Lab11/Lab11.md"
+    },
+    {
+      "blob_sha": "46223ad4e80399cedee499045ca3b6cd156e1c4d",
+      "path": "2026010014李丰韧/Lab11/imgs/lab11_file.png"
+    },
+    {
+      "blob_sha": "108cc30c626e8f061675eee123f3d13a482a8850",
+      "path": "2026010014李丰韧/Lab11/imgs/lab11_phase1.png"
+    },
+    {
+      "blob_sha": "d499f6d9a5d42b6dc3f89fc6df73b5736f7ac981",
+      "path": "2026010014李丰韧/Lab11/imgs/lab11_scanf.png"
+    }
+  ],
+  "github_login": "LiFengRen64",
+  "head_sha": "fae79fdee2f0a2c7e70026e977252c4e1b1c5654",
+  "pr_number": 545,
+  "schema_version": 1,
+  "source_workflow_run_id": 48757744810,
+  "student_id": "2026010014",
+  "verified_from": "trusted_gitHub_event_and_exact_sha"
+}
