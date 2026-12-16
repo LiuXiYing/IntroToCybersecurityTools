@@ -1,5 +1,6 @@
 ﻿course_id,student_id,github_login,assignment_id,mode,pr_number,review_status,deadline,effective_submission_at,late_seconds,grace_applied,cap_percent,max_points,awarded_points,record_status,rule_version
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab1,legacy,0,BACKFILL,2026-10-17T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010001,xiequankang,Lab1,legacy,581,PASS,2026-10-17T00:00:00+08:00,2026-12-16T17:00:52+08:00,5245252,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010003,piqppq,Lab1,legacy,0,BACKFILL,2026-10-17T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010004,chthoilxy,Lab1,legacy,0,BACKFILL,2026-10-17T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010005,lxy294,Lab1,legacy,0,BACKFILL,2026-10-17T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
@@ -48,6 +49,7 @@ intro-to-cybersecurity-tools,2026010049,jiang-feng660,Lab1,legacy,0,BACKFILL,202
 intro-to-cybersecurity-tools,2026010050,fz-2026,Lab1,legacy,0,BACKFILL,2026-10-17T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab10,tiered,466,PASS,2026-12-05T00:00:00+08:00,2026-12-02T19:11:15+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010001,xiequankang,Lab10,tiered,481,PASS,2026-12-05T00:00:00+08:00,2026-12-03T19:31:27+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010003,piqppq,Lab10,tiered,578,PASS,2026-12-05T00:00:00+08:00,2026-12-16T16:10:11+08:00,1008611,False,60,10.00,6.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010004,chthoilxy,Lab10,tiered,460,PASS,2026-12-05T00:00:00+08:00,2026-11-29T13:24:05+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010005,lxy294,Lab10,tiered,501,PASS,2026-12-05T00:00:00+08:00,2026-12-04T11:17:39+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010006,lilinxuan8414,Lab10,tiered,443,PASS,2026-12-05T00:00:00+08:00,2026-11-27T16:40:06+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
@@ -94,6 +96,7 @@ intro-to-cybersecurity-tools,2026010049,jiang-feng660,Lab10,tiered,463,PASS,2026
 intro-to-cybersecurity-tools,2026010050,fz-2026,Lab10,tiered,467,PASS,2026-12-05T00:00:00+08:00,2026-12-02T20:09:41+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab11,tiered,516,PASS,2026-12-12T00:00:00+08:00,2026-12-09T19:02:44+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010001,xiequankang,Lab11,tiered,526,PASS,2026-12-12T00:00:00+08:00,2026-12-10T21:22:03+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010003,piqppq,Lab11,tiered,579,PASS,2026-12-12T00:00:00+08:00,2026-12-16T16:30:31+08:00,405031,False,75,10.00,7.50,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010004,chthoilxy,Lab11,tiered,517,PASS,2026-12-12T00:00:00+08:00,2026-12-09T18:37:04+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010005,lxy294,Lab11,tiered,552,PASS,2026-12-12T00:00:00+08:00,2026-12-12T13:06:00+08:00,47160,False,90,10.00,9.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010006,lilinxuan8414,Lab11,tiered,503,PASS,2026-12-12T00:00:00+08:00,2026-12-05T11:01:59+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
@@ -137,13 +140,19 @@ intro-to-cybersecurity-tools,2026010048,aurora-lxy6,Lab11,tiered,549,PASS,2026-1
 intro-to-cybersecurity-tools,2026010049,jiang-feng660,Lab11,tiered,522,PASS,2026-12-12T00:00:00+08:00,2026-12-10T18:18:39+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010050,fz-2026,Lab11,tiered,527,PASS,2026-12-12T00:00:00+08:00,2026-12-10T21:35:35+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab12,tiered,566,PASS,2026-12-19T00:00:00+08:00,2026-12-15T19:28:57+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010003,piqppq,Lab12,tiered,580,PASS,2026-12-19T00:00:00+08:00,2026-12-16T16:55:01+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010006,lilinxuan8414,Lab12,tiered,559,PASS,2026-12-19T00:00:00+08:00,2026-12-13T22:29:54+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010009,LIV1982,Lab12,tiered,574,PASS,2026-12-19T00:00:00+08:00,2026-12-16T14:28:33+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010010,xx740,Lab12,tiered,539,PASS,2026-12-19T00:00:00+08:00,2026-12-11T10:28:50+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010015,6sesame6,Lab12,tiered,554,PASS,2026-12-19T00:00:00+08:00,2026-12-12T22:36:20+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010017,PZY200802,Lab12,tiered,568,PASS,2026-12-19T00:00:00+08:00,2026-12-16T01:33:45+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010025,guosixin,Lab12,tiered,534,PASS,2026-12-19T00:00:00+08:00,2026-12-11T09:21:22+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010027,S-lion,Lab12,tiered,530,PASS,2026-12-19T00:00:00+08:00,2026-12-11T08:10:53+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010028,sdy0123,Lab12,tiered,571,PASS,2026-12-19T00:00:00+08:00,2026-12-16T13:12:32+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010030,liukuoming,Lab12,tiered,533,PASS,2026-12-19T00:00:00+08:00,2026-12-11T08:59:09+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010031,ZDS0720,Lab12,tiered,537,PASS,2026-12-19T00:00:00+08:00,2026-12-11T09:38:58+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010034,Caokaiyu7901,Lab12,tiered,569,PASS,2026-12-19T00:00:00+08:00,2026-12-16T12:21:07+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010035,psx-2026,Lab12,tiered,572,PASS,2026-12-19T00:00:00+08:00,2026-12-16T13:12:34+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010037,wsh-2026,Lab12,tiered,558,PASS,2026-12-19T00:00:00+08:00,2026-12-13T21:07:37+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010040,Eternal-ai-oss,Lab12,tiered,550,PASS,2026-12-19T00:00:00+08:00,2026-12-12T12:50:37+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010041,zhangmeng006,Lab12,tiered,560,PASS,2026-12-19T00:00:00+08:00,2026-12-14T15:42:38+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
@@ -197,6 +206,7 @@ intro-to-cybersecurity-tools,2026010048,aurora-lxy6,Lab2,legacy,0,BACKFILL,2026-
 intro-to-cybersecurity-tools,2026010049,jiang-feng660,Lab2,legacy,0,BACKFILL,2026-10-20T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010050,fz-2026,Lab2,legacy,0,BACKFILL,2026-10-20T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab3,legacy,0,BACKFILL,2026-10-24T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010001,xiequankang,Lab3,legacy,577,PASS,2026-10-24T00:00:00+08:00,2026-12-16T15:40:22+08:00,4635622,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010003,piqppq,Lab3,legacy,0,BACKFILL,2026-10-24T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010004,chthoilxy,Lab3,legacy,0,BACKFILL,2026-10-24T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010005,lxy294,Lab3,legacy,0,BACKFILL,2026-10-24T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
@@ -336,6 +346,7 @@ intro-to-cybersecurity-tools,2026010048,aurora-lxy6,Lab5,legacy,0,BACKFILL,2026-
 intro-to-cybersecurity-tools,2026010049,jiang-feng660,Lab5,legacy,0,BACKFILL,2026-10-31T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010050,fz-2026,Lab5,legacy,0,BACKFILL,2026-10-31T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab6,legacy,0,BACKFILL,2026-11-07T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010001,xiequankang,Lab6,legacy,573,PASS,2026-11-07T00:00:00+08:00,2026-12-16T14:21:15+08:00,3421275,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010003,piqppq,Lab6,legacy,344,PASS,2026-11-07T00:00:00+08:00,2026-11-13T08:54:27+08:00,550467,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010004,chthoilxy,Lab6,legacy,0,BACKFILL,2026-11-07T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010005,lxy294,Lab6,legacy,0,BACKFILL,2026-11-07T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
@@ -382,6 +393,7 @@ intro-to-cybersecurity-tools,2026010048,aurora-lxy6,Lab6,legacy,0,BACKFILL,2026-
 intro-to-cybersecurity-tools,2026010049,jiang-feng660,Lab6,legacy,0,BACKFILL,2026-11-07T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010050,fz-2026,Lab6,legacy,0,BACKFILL,2026-11-07T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab7,legacy,0,BACKFILL,2026-11-14T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010001,xiequankang,Lab7,legacy,575,PASS,2026-11-14T00:00:00+08:00,2026-12-16T15:25:30+08:00,2820330,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010003,piqppq,Lab7,legacy,394,PASS,2026-11-14T00:00:00+08:00,2026-11-19T20:17:46+08:00,505066,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010004,chthoilxy,Lab7,legacy,331,PASS,2026-11-14T00:00:00+08:00,2026-11-11T21:24:49+08:00,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010005,lxy294,Lab7,legacy,0,BACKFILL,2026-11-14T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
@@ -429,6 +441,7 @@ intro-to-cybersecurity-tools,2026010049,jiang-feng660,Lab7,legacy,0,BACKFILL,202
 intro-to-cybersecurity-tools,2026010050,fz-2026,Lab7,legacy,0,BACKFILL,2026-11-14T00:00:00+08:00,,0,False,,,,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab8,tiered,376,PASS,2026-11-21T00:00:00+08:00,2026-11-16T20:40:34+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010001,xiequankang,Lab8,tiered,375,PASS,2026-11-21T00:00:00+08:00,2026-11-15T21:08:52+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010003,piqppq,Lab8,tiered,570,PASS,2026-11-21T00:00:00+08:00,2026-12-16T14:32:34+08:00,2212354,False,40,10.00,4.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010004,chthoilxy,Lab8,tiered,366,PASS,2026-11-21T00:00:00+08:00,2026-11-13T18:13:38+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010005,lxy294,Lab8,tiered,393,PASS,2026-11-21T00:00:00+08:00,2026-11-19T19:06:44+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010006,lilinxuan8414,Lab8,tiered,373,PASS,2026-11-21T00:00:00+08:00,2026-11-15T01:11:21+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
@@ -475,6 +488,7 @@ intro-to-cybersecurity-tools,2026010049,jiang-feng660,Lab8,tiered,365,PASS,2026-
 intro-to-cybersecurity-tools,2026010050,fz-2026,Lab8,tiered,385,PASS,2026-11-21T00:00:00+08:00,2026-11-18T23:15:42+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2024204005,sky0blue,Lab9,tiered,424,PASS,2026-11-28T00:00:00+08:00,2026-11-24T21:00:18+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010001,xiequankang,Lab9,tiered,430,PASS,2026-11-28T00:00:00+08:00,2026-11-26T19:07:28+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
+intro-to-cybersecurity-tools,2026010003,piqppq,Lab9,tiered,576,PASS,2026-11-28T00:00:00+08:00,2026-12-16T15:34:39+08:00,1611279,False,40,10.00,4.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010004,chthoilxy,Lab9,tiered,415,PASS,2026-11-28T00:00:00+08:00,2026-11-21T22:13:09+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010005,lxy294,Lab9,tiered,459,PASS,2026-11-28T00:00:00+08:00,2026-11-29T13:09:15+08:00,133755,False,90,10.00,9.00,FINALIZED,2026-fall-v1
 intro-to-cybersecurity-tools,2026010006,lilinxuan8414,Lab9,tiered,408,PASS,2026-11-28T00:00:00+08:00,2026-11-20T17:36:09+08:00,0,False,100,10.00,10.00,FINALIZED,2026-fall-v1
