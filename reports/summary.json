@@ -9,30 +9,30 @@
     },
     "Lab10": {
       "deadline": "2026-12-05T00:00:00+08:00",
-      "finalized": 47,
+      "finalized": 48,
       "mode": "tiered",
-      "receipts": 47,
-      "scored": 47
+      "receipts": 48,
+      "scored": 48
     },
     "Lab11": {
       "deadline": "2026-12-12T00:00:00+08:00",
-      "finalized": 44,
+      "finalized": 45,
       "mode": "tiered",
-      "receipts": 45,
-      "scored": 44
+      "receipts": 46,
+      "scored": 45
     },
     "Lab12": {
       "deadline": "2026-12-19T00:00:00+08:00",
-      "finalized": 20,
+      "finalized": 23,
       "mode": "tiered",
-      "receipts": 20,
-      "scored": 20
+      "receipts": 23,
+      "scored": 23
     },
     "Lab2": {
       "deadline": "2026-10-20T00:00:00+08:00",
-      "finalized": 46,
+      "finalized": 47,
       "mode": "legacy",
-      "receipts": 46,
+      "receipts": 47,
       "scored": 0
     },
     "Lab3": {
@@ -44,49 +44,49 @@
     },
     "Lab4": {
       "deadline": "2026-10-26T00:00:00+08:00",
-      "finalized": 46,
+      "finalized": 48,
       "mode": "legacy",
-      "receipts": 46,
+      "receipts": 48,
       "scored": 0
     },
     "Lab5": {
       "deadline": "2026-10-31T00:00:00+08:00",
-      "finalized": 46,
+      "finalized": 47,
       "mode": "legacy",
-      "receipts": 46,
+      "receipts": 47,
       "scored": 0
     },
     "Lab6": {
       "deadline": "2026-11-07T00:00:00+08:00",
-      "finalized": 47,
+      "finalized": 48,
       "mode": "legacy",
-      "receipts": 47,
+      "receipts": 48,
       "scored": 0
     },
     "Lab7": {
       "deadline": "2026-11-14T00:00:00+08:00",
-      "finalized": 47,
+      "finalized": 48,
       "mode": "legacy",
-      "receipts": 47,
+      "receipts": 48,
       "scored": 0
     },
     "Lab8": {
       "deadline": "2026-11-21T00:00:00+08:00",
-      "finalized": 47,
+      "finalized": 48,
       "mode": "tiered",
-      "receipts": 47,
-      "scored": 47
+      "receipts": 48,
+      "scored": 48
     },
     "Lab9": {
       "deadline": "2026-11-28T00:00:00+08:00",
-      "finalized": 45,
+      "finalized": 46,
       "mode": "tiered",
-      "receipts": 45,
-      "scored": 45
+      "receipts": 46,
+      "scored": 46
     }
   },
   "course_id": "intro-to-cybersecurity-tools",
   "errors": 0,
-  "generated_at": "2026-12-16T09:18:02.169373+00:00",
+  "generated_at": "2026-12-17T01:31:25.469733+00:00",
   "schema_version": 1
 }
