@@ -1,0 +1,37 @@
+{
+  "assignment_id": "Lab13",
+  "course_id": "intro-to-cybersecurity-tools",
+  "created_at": "2026-12-18T01:41:55.235979+00:00",
+  "eligibility": "ELIGIBLE",
+  "eligibility_rule_version": "v1",
+  "event_at": "2026-12-18T01:40:56+00:00",
+  "files": [
+    {
+      "blob_sha": "83dda27b6835f3c9287b883b56437f99022f1716",
+      "path": "2026010004江翔/Lab13/Lab13.md"
+    },
+    {
+      "blob_sha": "54700654856af9ed7a5b6ca44798bcf538b81acb",
+      "path": "2026010004江翔/Lab13/imgs/lab13_stack.png"
+    },
+    {
+      "blob_sha": "517c9c47b212813301085f3d228952080ee91628",
+      "path": "2026010004江翔/Lab13/imgs/lab13_stack_ops.png"
+    },
+    {
+      "blob_sha": "9231ecdc4fc85728764a981ed83ef772d34b77cc",
+      "path": "2026010004江翔/Lab13/imgs/lab13_success.png"
+    },
+    {
+      "blob_sha": "91801e88b6b66495b32143896fe2a504b23e7483",
+      "path": "2026010004江翔/Lab13/imgs/lab13_touch2.png"
+    }
+  ],
+  "github_login": "chthoilxy",
+  "head_sha": "3acd1a6c84326dacf7f835eb58985ddaf2c1877e",
+  "pr_number": 610,
+  "schema_version": 1,
+  "source_workflow_run_id": 50203210916,
+  "student_id": "2026010004",
+  "verified_from": "trusted_gitHub_event_and_exact_sha"
+}
