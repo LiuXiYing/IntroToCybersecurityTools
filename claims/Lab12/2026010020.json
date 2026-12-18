@@ -1,0 +1,33 @@
+{
+  "assignment_id": "Lab12",
+  "course_id": "intro-to-cybersecurity-tools",
+  "created_at": "2026-12-18T02:50:14.018188+00:00",
+  "eligibility": "ELIGIBLE",
+  "eligibility_rule_version": "v1",
+  "event_at": "2026-12-18T02:45:59+00:00",
+  "files": [
+    {
+      "blob_sha": "43d2e201f1f42a9046ab6d32ad63b252840e98e0",
+      "path": "2026010020茅晓文浩/Lab12/Lab12.md"
+    },
+    {
+      "blob_sha": "0056b07f882f8e2b1a2b308eba384f669dd0aab9",
+      "path": "2026010020茅晓文浩/Lab12/imgs/lab12_input.png"
+    },
+    {
+      "blob_sha": "fb30b65f20cc793db5ad315375d79748a061b334",
+      "path": "2026010020茅晓文浩/Lab12/imgs/lab12_normal_stack.png"
+    },
+    {
+      "blob_sha": "cf35bd0a1fc7a0a428595ec838fb28d2fbd425db",
+      "path": "2026010020茅晓文浩/Lab12/imgs/lab12_return.png"
+    }
+  ],
+  "github_login": "MXWH123",
+  "head_sha": "1880667ef830a491115b885041c4bdbc698676e4",
+  "pr_number": 615,
+  "schema_version": 1,
+  "source_workflow_run_id": 50211978521,
+  "student_id": "2026010020",
+  "verified_from": "trusted_gitHub_event_and_exact_sha"
+}
