@@ -30,10 +30,10 @@
     },
     "Lab13": {
       "deadline": "2026-12-26T00:00:00+08:00",
-      "finalized": 30,
+      "finalized": 41,
       "mode": "tiered",
-      "receipts": 30,
-      "scored": 30
+      "receipts": 41,
+      "scored": 41
     },
     "Lab2": {
       "deadline": "2026-10-20T00:00:00+08:00",
@@ -86,14 +86,14 @@
     },
     "Lab9": {
       "deadline": "2026-11-28T00:00:00+08:00",
-      "finalized": 46,
+      "finalized": 47,
       "mode": "tiered",
-      "receipts": 46,
-      "scored": 46
+      "receipts": 47,
+      "scored": 47
     }
   },
   "course_id": "intro-to-cybersecurity-tools",
   "errors": 0,
-  "generated_at": "2026-12-25T00:23:37.384145+00:00",
+  "generated_at": "2026-12-26T00:14:41.040949+00:00",
   "schema_version": 1
 }
